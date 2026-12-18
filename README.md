@@ -12,7 +12,7 @@
 
 I'm a Senior Software Engineer with **9+ years of experience** designing, building, and operating production software across backend services, web and desktop applications, cloud infrastructure, and distributed systems.
 
-I'm currently a **Software Engineer III at New Millennium**, where I stepped from co-leading a team of four software engineers into a dedicated **DevOps and platform engineering role** to fill a high-impact organizational need. Before that transition, my team built C#/.NET APIs and engineering-system integrations connecting joist detailing and design workflows to automate data exchange and eliminate manual handoffs. Today, I apply that software engineering foundation to delivery infrastructure, deployment automation, and developer tooling.
+I'm currently a **Software Engineer III at New Millennium**, working in a dedicated **DevOps and platform engineering role**. I moved into it from co-leading a team of four software engineers to fill a needed gap in the organization. Before that transition, my team built C#/.NET APIs and engineering-system integrations connecting joist detailing and design workflows to automate data exchange and eliminate manual handoffs. Today, I apply that software engineering foundation to delivery infrastructure, deployment automation, and developer tooling.
 
 Across my work, I focus on:
 
@@ -22,47 +22,13 @@ Across my work, I focus on:
 
 I hold a **B.S. in Computer Science from Purdue University**.
 
-## 🛠️ Technologies & Tools
-
-### Languages & Platforms
-
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Front-End
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-
-### Back-End & Data
-
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### DevOps, Cloud & Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge)
-![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge)
-![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
 ## 👨‍💻 Projects
 
 ### [Dispatch](https://github.com/smithhe/Dispatch)
 
 **Private-first AI agent orchestration and dispatch platform**
 
-Dispatch coordinates AI engineering agents across a structured domain hierarchy (`Organization → Product → Project → Ticket`) backed by Linear and GitHub, enforcing policy boundaries, cumulative guardrails, and a canonical 6-stage workflow state machine.
+Dispatch coordinates AI engineering agents across Linear and GitHub, enforcing scoped policy boundaries, layered guardrails, and a six-stage workflow state machine.
 
 The platform is built as a Rust workspace (`dispatch-core`, an Axum HTTP API in `dispatch-server`, and a standalone stdio MCP bridge in `dispatch-mcp`) backed by PostgreSQL (`sqlx`), paired with a React + Vite + TypeScript web workspace and a Tauri v2 desktop shell.
 
@@ -105,11 +71,45 @@ Built with an ASP.NET Core / .NET backend, a Blazor WebAssembly frontend, and Po
 
 I run an agent-operated homelab built on **Proxmox, OpenTofu, Ansible, Docker, Python, and Linux**.
 
-Infrastructure changes flow through declarative, reproducible IaC and two-phase human-approved deployment workflows—giving me a realistic testbed for virtualization, networking, and self-hosted automation that carries directly back into my production DevOps work.
+Infrastructure changes flow through declarative, reproducible IaC and two-phase, human-approved deployment workflows. I use it to test virtualization, networking, and deployment automation that I carry back into my DevOps work.
+
+## 🛠️ Technologies & Tools
+
+### Languages & Platforms
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Front-End
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+
+### Back-End & Data
+
+![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### DevOps, Cloud & Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge)
+![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## 🎮 Outside Work
 
-Outside of day-to-day backend and platform work, I build indie games in **Godot 4 with C# / .NET**—currently exploring turn-based medieval strategy, tactical simulation architecture, and stylized 3D systems as a creative engineering outlet.
+I build indie games in **Godot 4** with **C#**, currently exploring turn-based medieval strategy and tactical simulation.
 
 ## 📫 Contact Me
 
