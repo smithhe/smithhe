@@ -12,7 +12,7 @@
 
 I'm a Senior Software Engineer with **9+ years of experience** designing, building, and operating production software across backend services, web and desktop applications, cloud infrastructure, and distributed systems.
 
-I'm currently a **Software Engineer III at New Millennium**, where I stepped from co-leading a four-engineer product team into a dedicated **DevOps and platform engineering role** to fill a high-impact organizational need. Before that transition, my team built C#/.NET APIs and engineering-system integrations connecting joist detailing and design workflows to automate data exchange and eliminate manual handoffs. Today, I apply that software engineering foundation to delivery infrastructure, deployment automation, and developer tooling.
+I'm currently a **Software Engineer III at New Millennium**, where I stepped from co-leading a team of four software engineers into a dedicated **DevOps and platform engineering role** to fill a high-impact organizational need. Before that transition, my team built C#/.NET APIs and engineering-system integrations connecting joist detailing and design workflows to automate data exchange and eliminate manual handoffs. Today, I apply that software engineering foundation to delivery infrastructure, deployment automation, and developer tooling.
 
 Across my work, I focus on:
 
