@@ -48,7 +48,6 @@ I hold a **B.S. in Computer Science from Purdue University**.
 ### DevOps, Cloud & Infrastructure
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge)
 ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
@@ -104,9 +103,9 @@ Built with an ASP.NET Core / .NET backend, a Blazor WebAssembly frontend, and Po
 
 ## 🏡 Homelab & Infrastructure Automation
 
-I run an agent-operated homelab built on **Proxmox, OpenTofu, Ansible, Python, and Linux** alongside **Docker, Kubernetes, Prometheus, and Grafana**.
+I run an agent-operated homelab built on **Proxmox, OpenTofu, Ansible, Docker, Python, and Linux**.
 
-Infrastructure changes flow through declarative, reproducible IaC and two-phase human-approved deployment workflows—giving me a realistic testbed for virtualization, networking, observability, and self-hosted automation that carries directly back into my production DevOps work.
+Infrastructure changes flow through declarative, reproducible IaC and two-phase human-approved deployment workflows—giving me a realistic testbed for virtualization, networking, and self-hosted automation that carries directly back into my production DevOps work.
 
 ## 🎮 Outside Work
 
